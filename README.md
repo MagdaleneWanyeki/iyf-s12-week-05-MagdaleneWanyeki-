@@ -2,7 +2,7 @@
 
 ## Author
 - **Name:** Magdalene Wanja Wanyeki
-- **GitHub:** [@magdalenewanyeki78](https://github.com/magdalenewanyeki78)
+- **GitHub:** [@magdalenewanyeki](https://github.com/magdalenewanyeki)
 - **Date:** 10 November 2026
 
 ## Project Description
@@ -69,4 +69,4 @@ I also found event bubbling and event delegation challenging, especially when ha
 Another challenge was managing tasks when adding, editing, completing, and deleting them. I solved these challenges by breaking the project into smaller functions and testing each feature individually.
 
 ## Live Demo (if deployed)
-[View Live Demo](https://your-deployed-url.com)
+[View Live Demo](https://magdalenewanyeki.github.io/iyf-s12-week-05-MagdaleneWanyeki-/)
